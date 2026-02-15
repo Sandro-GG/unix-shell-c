@@ -33,4 +33,4 @@ The goal of this project is to demystify how a shell works by implementing a "Re
 1. Clone the repository.
 2. Compile the source:
    ```bash
-   gcc -o myshell main.c
+   gcc -o myshell unixshell.c
